@@ -1,4 +1,4 @@
-# Welcome to Android tutorial samples for biginner
+Welcome to Android tutorial samples for biginner
 
 <img width="400"  alt="Android tutorial samples for biginner" align="middle" src="https://github.com/mahmood-ghaem/AndroidTutorialSamples_Biginner/blob/master/readmeImage.png" />
 
