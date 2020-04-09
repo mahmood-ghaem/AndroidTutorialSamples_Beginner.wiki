@@ -1,1 +1,1 @@
-Custom_Toast_View
+![Custom Toast View](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Biginner/blob/master/Custom_Toast_View/screenshot.gif)
