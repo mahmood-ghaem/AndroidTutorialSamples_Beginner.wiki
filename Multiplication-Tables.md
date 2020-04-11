@@ -2,7 +2,7 @@
 
 Please don't change the folder name (MultiplicationTables).
 
-###Step by step tutorial
+### Step by step tutorial
 ```java
 /**
  * 1 - add listView and seekBar to layout and set id
