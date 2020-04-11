@@ -1,6 +1,5 @@
 ![Custom Toast View](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Biginner/blob/master/SoundDemo/screenshot.gif)
 
-Please don't change the folder name (SoundDemo).
 
 ### You can write code step by step
 
@@ -171,3 +170,4 @@ public class MainActivity extends AppCompatActivity
     }
 }
 ```
+>Please don't change the folder name (SoundDemo).
