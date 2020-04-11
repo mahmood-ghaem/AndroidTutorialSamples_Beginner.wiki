@@ -21,6 +21,7 @@ Follow these steps in the top MainActivity.java
  * 7 - create handler and runnable
  */
 ```
+> Please don't change the folder name (SoundDemo).
 ```java
 public class MainActivity extends AppCompatActivity
 {
@@ -170,4 +171,3 @@ public class MainActivity extends AppCompatActivity
     }
 }
 ```
->Please don't change the folder name (SoundDemo).
