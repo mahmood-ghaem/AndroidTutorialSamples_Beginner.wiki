@@ -1,4 +1,4 @@
-Welcome to Android tutorial samples for biginner
+Welcome to Android tutorial samples for beginner
 
 <img width="400"  alt="Android tutorial samples for beginner" align="middle" src="https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/blob/master/readmeImage.png" />
 <hr>
