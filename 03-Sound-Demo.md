@@ -1,4 +1,4 @@
-![Custom Toast View](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Biginner/blob/master/SoundDemo/screenshot.gif)
+![Custom Toast View](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/blob/master/SoundDemo/screenshot.gif)
 
 
 ### You can write code step by step

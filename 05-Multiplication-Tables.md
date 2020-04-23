@@ -1,4 +1,4 @@
-![Multiplication Tables](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Biginner/blob/master/MultiplicationTables/screenshot.gif)
+![Multiplication Tables](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/blob/master/MultiplicationTables/screenshot.gif)
 
 
 
@@ -14,6 +14,6 @@
  */
 ```
 
-[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Biginner/blob/master/MultiplicationTables/app/src/main/java/nl/mahmood/multiplicationtables/MainActivity.java)
+[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/blob/master/MultiplicationTables/app/src/main/java/nl/mahmood/multiplicationtables/MainActivity.java)
 
 > Please don't change the folder name (MultiplicationTables).
