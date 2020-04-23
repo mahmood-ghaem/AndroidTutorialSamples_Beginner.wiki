@@ -1,6 +1,6 @@
 Welcome to Android tutorial samples for biginner
 
-<img width="400"  alt="Android tutorial samples for beginner" align="middle" src="https://github.com/mahmood-ghaem/AndroidTutorialSamples_Biginner/blob/master/readmeImage.png" />
+<img width="400"  alt="Android tutorial samples for beginner" align="middle" src="https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/blob/master/readmeImage.png" />
 <hr>
 I'm going to publish some basic Android project in this repository. I hope you like them.
 
