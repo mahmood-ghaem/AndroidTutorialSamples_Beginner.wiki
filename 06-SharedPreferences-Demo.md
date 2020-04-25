@@ -10,6 +10,6 @@
  */
 ```
 
-[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/blob/master/SharedPreferencesDemo/app/src/main/java/nl/mahmood/SharedPreferencesDemo/MainActivity.java)
+[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/blob/master/SharedPreferencesDemo/app/src/main/java/nl/mahmood/sharedpreferencesdemo/MainActivity.java)
 
 >[Read More](https://developer.android.com/training/data-storage/shared-preferences)
