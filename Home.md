@@ -15,6 +15,8 @@ I'm going to publish some basic Android project in this repository. I hope you l
 
 [5 - Multiplication Tables](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/05-Multiplication-Tables)
 
+[6 - SharedPreferences Demo](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/06-SharedPreferences-Demo)
+
 I would be happy to know your feedback and help me to develop these examples.
 
 Good luck!
