@@ -19,6 +19,9 @@ I'm going to publish some basic Android project in this repository. I hope you l
 
 [7 - ContextMenu Demo](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/07-ContextMenu-Demo)
 
+[8 - Map Calculate Area](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/08-Map-Calculate-Area)
+
+
 I would be happy to know your feedback and help me to develop these examples.
 
 Good luck!
