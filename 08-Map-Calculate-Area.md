@@ -5,7 +5,7 @@
 ### Map Calculate Area
 ```java
 /**
- * We learn about Calculate area on google map between 4 point.
+ * We learn about Calculate area on google map between 4 points.
  */
 ```
 
