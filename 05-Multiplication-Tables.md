@@ -16,4 +16,3 @@
 
 [You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/blob/master/MultiplicationTables/app/src/main/java/nl/mahmood/multiplicationtables/MainActivity.java)
 
-> Please don't change the folder name (MultiplicationTables).
