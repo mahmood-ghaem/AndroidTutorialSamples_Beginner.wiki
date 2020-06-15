@@ -3,7 +3,8 @@ Welcome to Android tutorial samples for beginner
 <img width="400"  alt="Android tutorial samples for beginner" align="middle" src="https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/blob/master/readmeImage.png" />
 <hr>
 I'm going to publish some basic Android project in this repository. I hope you like them.
-
+<br />
+## Sample Code
 
 [1 - Custom Toast View](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/01-Custom-Toast-View)
 
