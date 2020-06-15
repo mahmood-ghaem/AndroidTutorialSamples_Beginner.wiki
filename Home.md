@@ -4,6 +4,7 @@ Welcome to Android tutorial samples for beginner
 <hr>
 I'm going to publish some basic Android project in this repository. I hope you like them.
 <br />
+
 ## Sample Code
 
 [1 - Custom Toast View](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/01-Custom-Toast-View)
