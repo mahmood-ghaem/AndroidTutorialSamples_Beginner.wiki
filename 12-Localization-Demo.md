@@ -11,8 +11,8 @@
 	** Create layout-ldrtl
 	** Create drawable-ldrtl
 - Positional string arguments
-	** To add some charecters inside string values in code.
-	** That is use full to put variables inside resurce values.
+	** To add some characters inside string values in code.
+	** That is use full to put variables inside resource values.
 - Test Localization in Design Mode in Android Studio 
 
 [You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/blob/master/LocalizationDemo/app/src/main/)
