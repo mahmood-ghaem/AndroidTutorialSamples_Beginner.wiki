@@ -29,6 +29,10 @@ I'm going to publish some basic Android project in this repository. I hope you l
 
 [11 - ViewPager](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/11-ViewPager)
 
+[12 - Localization Demo](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/12-Localization-Demo)
+
+
+
 
 I would be happy to know your feedback and help me to develop these examples.
 
