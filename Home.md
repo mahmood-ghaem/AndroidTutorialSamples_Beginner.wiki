@@ -35,6 +35,8 @@ I'm going to publish some basic Android project in this repository. I hope you l
 
 [14 - Check Internet Connection](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/14-Check-Internet-Connection)
 
+[15 - Job Scheduler](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/15-Job-Scheduler)
+
 
 I would be happy to know your feedback and help me to develop these examples.
 
