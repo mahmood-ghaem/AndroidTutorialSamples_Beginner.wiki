@@ -41,6 +41,9 @@ I'm going to publish some basic Android project in this repository. I hope you l
 
 [17 - Android Foreground Service](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/17-Android-Foreground-Service)
 
+[18 - Android Bound Service](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Beginner/wiki/18-Android-Bound-Service)
+
+
 
 I would be happy to know your feedback and help me to develop these examples.
 
